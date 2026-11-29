@@ -2088,8 +2088,151 @@ const datosTemas = {
     "bloque5": {
         n: "🚦 SEGURIDAD VIAL",
         subcarpetas: [
-            { nombre: "27. Reglamento General de Circulación: Ámbito de aplicación", tests: [] },
-            { nombre: "28. Ley de Seguridad Vial: conceptos básicos", tests: [] },
+            { nombre: "27. Reglamento General de Circulación: Ámbito de aplicación", 
+  tests: [
+    {
+      "id": 104,
+      "nombre": "Reglamento General de Circulación: ámbito de aplicación - Test n°1",
+      "preguntas": [
+        { "q": "SEGÚN EL ARTÍCULO 1 DEL REGLAMENTO GENERAL DE CIRCULACIÓN, ¿EN QUÉ TERRITORIO ES APLICABLE ESTA NORMA?", "ops": ["Solo en áreas urbanas.", "En todo el territorio nacional.", "Solo en autopistas y autovías.", "Solo en la península."] },
+        { "q": "DE CONFORMIDAD CON EL ÁMBITO DE APLICACIÓN DEL REGLAMENTO GENERAL DE CIRCULACIÓN, LOS PRECEPTOS SON APLICABLES A...", "ops": ["Solo peatones.", "Solo conductores de vehículos a motor.", "Usuarios de vías públicas y privadas abiertas al público.", "Exclusivamente propietarios de terrenos."] },
+        { "q": "SEGÚN EL REGLAMENTO GENERAL DE CIRCULACIÓN, ¿CUÁNDO PUEDEN LOS TITULARES DE VÍAS PRIVADAS REGULAR LA CIRCULACIÓN EN SUS RECINTOS?", "ops": ["En urbanizaciones y hoteles.", "En clubes y otros lugares de recreo.", "Cuando constituyan una colectividad indeterminada de personas.", "Todas son correctas."] },
+        { "q": "SEGÚN EL REGLAMENTO GENERAL DE CIRCULACIÓN, ¿QUÉ REAL DECRETO LEGISLATIVO ESTABLECE EL TEXTO ARTICULADO DE LA LEY SOBRE TRÁFICO?", "ops": ["Real Decreto Legislativo 6/2015, de 30 de octubre.", "Real Decreto Legislativo 5/2016, de 30 de marzo.", "Real Decreto Legislativo 6/2015, de 30 de abril.", "Real Decreto Legislativo 5/2016, de 30 de junio."] },
+        { "q": "SEGÚN EL ÁMBITO DE APLICACIÓN DEL REGLAMENTO GENERAL DE CIRCULACIÓN, ¿CUÁNDO PUEDEN LOS TITULARES DE VÍAS PRIVADAS REGULAR LA CIRCULACIÓN?", "ops": ["En urbanizaciones sin usuarios presentes.", "Terrecenos privados abiertos al uso público.", "En terrenos no aptos para la circulación.", "Todas son incorrectas."] },
+        { "q": "SEGÚN EL ÁMBITO DE APLICACIÓN DEL REGLAMENTO GENERAL DE CIRCULACIÓN, ¿QUIÉN PUEDE REGULAR LA CIRCULACIÓN EN VÍAS PRIVADAS NO ABIERTAS AL PÚBLICO?", "ops": ["Los usuarios.", "Los titulares de las vías o terrenos privados.", "Las autoridades locales.", "Los conductores de los vehículos."] },
+        { "q": "¿QUÉ CONDICIÓN DEBE CUMPLIR LA REGULACIÓN EN VÍAS PRIVADAS SEGÚN EL REGLAMENTO GENERAL DE CIRCULACIÓN?", "ops": ["Que sea autorizada por las autoridades locales.", "Que consten con la licencia correspondiente.", "Que permitan circular a cualquier vehículo.", "Que lo hagan de manera que no desvirtúen las normas, ni induzcan a confusión con ellas."] },
+        { "q": "SEGÚN EL ÁMBITO DE APLICACIÓN DEL REGLAMENTO GENERAL DE CIRCULACIÓN, ¿CUÁLES DE ESTOS ESPACIOS ESTÁN EXCLUIDOS?", "ops": ["Travesías.", "Caminos dentro de fincas privadas destinados al uso exclusivo de sus propietarios.", "Zonas de servicio en autovías.", "Áreas de descanso de autopistas."] }
+      ]
+    }
+  ]
+            { nombre: "28. Ley de Seguridad Vial: Conceptos básicos",
+  tests: [
+    {
+      "id": 105,
+      "nombre": "Ley de Seguridad Vial: Conceptos básicos - Test n°1",
+      "preguntas": [
+        { "q": "SEGÚN EL PUNTO 68 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, ¿QUÉ TIPO DE VÍA RESERVA SU USO EXCLUSIVAMENTE A AUTOMÓVILES Y ESTÁ SEÑALIZADA CON S-3 Y S-4?", "ops": ["Autopista.", "Autovía.", "Vía para automóviles.", "Carretera convencional."] },
+        { "q": "SEGÚN EL PUNTO 23 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, EL AUTOMÓVIL CONCEBIDO PARA REALIZAR EL ARRASTRE DE SEMIRREMOLQUES SE DENOMINA:", "ops": ["Vehículo articulado.", "Remolque.", "Tractocamión.", "Remolque ligero."] },
+        { "q": "EL VEHÍCULO ESPECIAL DESTINADO A SER ARRASTRADO POR UN TRACTOR AGRÍCOLA PARA EL TRANSPORTE DE PRODUCTOS SE LLAMA:", "ops": ["Máquina agrícola remolcada.", "Remolque agrícola.", "Portador.", "Tractor agrícola."] },
+        { "q": "¿QUÉ TÉRMINO DEFINE LA MASA QUE GRAVITA SOBRE EL SUELO, TRANSMITIDA POR TODAS LAS RUEDAS DE UN EJE?", "ops": ["Masa por eje.", "Tara.", "Masa en carga.", "M.M.A."] },
+        { "q": "SEGÚN EL PUNTO 34 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, EL VEHÍCULO DESTINADO A SER ARRASTRADO POR UN TRACTOR AGRÍCOLA PARA EL TRANSPORTE DE PRODUCTOS SE DENOMINA:", "ops": ["Tractocarro.", "Remolque agrícola.", "Máquina agrícola remolcada.", "Portador."] },
+        { "q": "UN VEHICULO PROVISTO DE MOTOR PARA SU PROPULSIÓN SEGÚN EL PUNTO 12 DE LA LEY DE SEGURIDAD VIAL ES UN:", "ops": ["Ciclomotor", "Ciclo.", "Vehículo de motor.", "Tranvía."] },
+        { "q": "¿CUÁL DE LOS SIGUIENTES ELEMENTOS QUEDA EXCLUIDO COMO CATADIÓPTRICO?", "ops": ["Señales retrorreflectantes del ARD.", "Catadioptricos obligatorios.", "Dispositivos que reflejan luz sin fuente interna.", "Placas de matrícula retrorreflectantes."] },
+        { "q": "¿CÓMO SE DENOMINA LA MASA DEL VEHÍCULO CON SU EQUIPO FIJO, SIN PASAJEROS NI CARGA?", "ops": ["Masa en carga.", "Tara.", "Masa por eje.", "M.M.A."] },
+        { "q": "EL REMOLQUE LIGERO, TIENE UNA MASA MÁXIMA AUTORIZADA DE:", "ops": ["Excede 750kg.", "No excede de 750 kg.", "Igual a 750kg", "Todas son incorrectas."] },
+        { "q": "SEGÚN EL PUNTO 33 DEL ANEXO I, EL VEHÍCULO ESPECIAL REMOLCADO PARA EFECTUAR TRABAJOS AGRÍCOLAS SE CONOCE COMO:", "ops": ["Máquina agrícola remolcada.", "Tractocarro.", "Tractor de servicios.", "Remolque agrícola."] },
+        { "q": "¿QUÉ LUZ SE UTILIZA PARA ALUMBRAR UNA DISTANCIA LARGA DE LA VÍA POR DELANTE DEL VEHÍCULO?", "ops": ["Luz de cruce.", "Luz de carretera.", "Luz de gálibo.", "Luz antiniebla."] },
+        { "q": "EL VEHÍCULO CON DOS PARTES RÍGIDAS UNIDAS POR UNA SECCIÓN ARTICULADA SE DENOMINA:", "ops": ["Tren de carretera.", "Automóvil.", "Tractocamión.", "Autobús articulado."] },
+        { "q": "SEGÚN EL PUNTO 18 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, EL VEHÍCULO CONCEBIDO PARA TRANSPORTE DE MERCANCÍAS SE DENOMINA:", "ops": ["Camión.", "Tractocarro.", "Autobús.", "Turismo."] },
+        { "q": "SEGÚN EL PUNTO 73 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, ¿QUÉ TIPO DE VÍA PÚBLICA SE ENCUENTRA DENTRO DE UN POBLADO, EXCLUYENDO LAS TRAVESÍAS?", "ops": ["Travesía.", "Vía interurbana.", "Vía urbana.", "Carretera convencional."] },
+        { "q": "SEGÚN EL PUNTO 33 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, LA MÁQUINA AGRÍCOLA REMOLCADA DEBE TENER UNA MASA DE:", "ops": ["Menos de 350 kg de masa.", "Menos de 750 kg de masa.", "Mas de 750 kg de masa.", "Todas son incorrectas."] }
+      ]
+    },
+    {
+      "id": 106,
+      "nombre": "Ley de Seguridad Vial: Conceptos básicos - Test n°2",
+      "preguntas": [
+        { "q": "DE CONFORMIDAD CON EL PUNTO 81 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, LA PARADA ES LA INMOVILIZACIÓN DE UN VEHÍCULO DURANTE UN TIEMPO...", "ops": ["No hay tiempo establecido", "Inferior a tres minutos.", "Inferior a dos minutos.", "Inferior a cinco minutos."] },
+        { "q": "SEGÚN EL PUNTO 1 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, LA PERSONA QUE MANEJA EL MECANISMO DE DIRECCIÓN DE UN VEHÍCULO SE DENOMINA:", "ops": ["Peatón.", "Conductor.", "Titular.", "Todas son correctas."] },
+        { "q": "SEGÚN LA LEY DE SEGURIDAD VIAL, VEHÍCULO CON AL MENOS DOS RUEDAS Y PROPULSADO PRINCIPALMENTE POR ENERGÍA MUSCULAR SE DENOMINA:", "ops": ["Bicicleta.", "Ciclo.", "Ciclomotor.", "Vehículo especial."] },
+        { "q": "LA LUZ UTILIZADA PARA MEJORAR LA VISIBILIDAD DEL VEHÍCULO EN CASO DE NIEBLA DENSA:", "ops": ["Luz antiniebla delantera.", "Señal de emergencia.", "Luz antiniebla trasera.", "Luz de marcha atrás."] },
+        { "q": "EN UNA INTERSECCIÓN, ¿QUÉ ELEMENTO ESTABLECE LA CIRCULACIÓN ROTATORIA ALREDEDOR DE UNA ISLETA CENTRAL?", "ops": ["Rotonda.", "Glorieta.", "Intersección.", "Paso a nivel."] },
+        { "q": "EL LÍMITE MÁXIMO DE MASA PARA LA UTILIZACIÓN DE UN VEHÍCULO CON CARGA EN VÍAS PÚBLICAS SE CONOCE COMO:", "ops": ["Masa en carga.", "Tara.", "M.M.A.", "Masa por eje."] },
+        { "q": "LA PERSONA QUE LLEVA UN COCHE DE NIÑO SE DENOMINA, SEGÚN EL PUNTO 4 DE LA LEY DE SEGURIDAD VIAL:", "ops": ["Viandante", "Conductor.", "Peatón.", "Usuario"] },
+        { "q": "¿CÓMO SE DENOMINA LA LUZ UTILIZADA PARA ALUMBRAR SIN DESLUMBRAR A LOS DEMÁS USUARIOS DE LA VÍA?", "ops": ["Luz de posición trasera.", "Luz antiniebla delantera.", "Luz de cruce.", "Luz de marcha atrás."] },
+        { "q": "SEGÚN EL PUNTO 27 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, EL VEHÍCULO ESPECIAL AUTOPROPULSADO CONCEBIDO PARA ARRASTRAR O EMPUJAR VAGONES:", "ops": ["Tractor agrícola.", "Tractor de obras.", "Tractor de servicios.", "Tractocarro."] },
+        { "q": "SEGÚN EL PUNTO 78 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, LA VÍA CICLISTA SEGREGADA DEL TRÁFICO MOTORIZADO Y CON TRAZADO INDEPENDIENTE ES...", "ops": ["Pista-bici.", "Carril-bici protegido.", "Senda ciclable.", "Acera-bici."] },
+        { "q": "SEGÚN EL PUNTO 72 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, ¿CÓMO SE DENOMINA UNA VÍA PÚBLICA QUE SE ENCUENTRA FUERA DE UN POBLADO?", "ops": ["Vía interurbana.", "Vía urbana.", "Vía ciclista.", "Travesía."] },
+        { "q": "LA LUZ UTILIZADA PARA INDICAR LA PRESENCIA Y LA ANCHURA DEL VEHÍCULO CUANDO SE LE VE DESDE DELANTE SE DENOMINA:", "ops": ["Luz de gálibo.", "Luz de posición delantera.", "Luz de carretera.", "Luz de cruce."] },
+        { "q": "DE CONFORMIDAD CON EL PUNTO 67 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, ¿QUÉ TIPO DE VÍA TIENE ACCESO LIMITADO A LAS PROPIEDADES COLINDANTES Y CALZADAS SEPARADAS?", "ops": ["Autovía.", "Autopista.", "Vía para automóviles.", "Carretera convencional."] },
+        { "q": "SEGÚN EL PUNTO 9 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, LOS VEHÍCULOS DENOMINADOS \"CICLOMOTORES\" INCLUYEN:", "ops": ["Vehículos diseñados para superar 45 km/h.", "Vehículos de dos ruedas con velocidad máxima de 50 km/h.", "Potencia máxima neta superior a 4 kW", "Todas son incorrectas."] },
+        { "q": "SEGÚN EL PUNTO 82 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, LA INMOVILIZACIÓN DE UN VEHÍCULO QUE NO CORRESPONDE A DETENCIÓN O PARADA SE CONOCE COMO...", "ops": ["Detención.", "Estacionamiento.", "Parada.", "Aparcamiento temporal."] }
+      ]
+    },
+    {
+      "id": 107,
+      "nombre": "Ley de Seguridad Vial: Conceptos básicos - Test n°3",
+      "preguntas": [
+        { "q": "SEGÚN EL PUNTO 24 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, EL AUTOMÓVIL CONSTITUIDO POR UN VEHÍCULO DE MOTOR ACOPLADO A UN SEMIRREMOLQUE SE DENOMINA:", "ops": ["Tren de carretera.", "Vehículo articulado.", "Tractocamión.", "Camión."] },
+        { "q": "SEGÚN EL PUNTO 5 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, LA PERSONA INSCRITA COMO RESPONSABLE DE UN VEHÍCULO EN EL REGISTRO OFICIAL SE DENOMINA:", "ops": ["Usuario del vehículo.", "Conductor habitual.", "Titular del vehículo.", "Peatón."] },
+        { "q": "PREGUNTA SEGÚN EL PUNTO 69 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, ¿QUÉ TIPO DE CARRETERA NO REÚNE LAS CARACTERÍSTICAS DE AUTOPISTAS, AUTOVÍAS O VÍAS PARA AUTOMÓVILES?", "ops": ["Autopista.", "Autovía.", "Vía ciclista.", "Carretera convencional."] },
+        { "q": "SEGÚN EL PUNTO 7 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, EL VEHÍCULO CON AL MENOS DOS RUEDAS PROPULSADO PRINCIPALMENTE POR ENERGÍA MUSCULAR SE DENOMINA:", "ops": ["Ciclo.", "Bicicleta.", "Ciclomotor.", "Vehículo de motor."] },
+        { "q": "SEGÚN LA LEY DE SEGURIDAD VIAL, LA CARRETERA ESPECIALMENTE PROYECTADA, CONSTRUIDA Y SEÑALIZADA COMO TAL PARA LA EXCLUSIVA CIRCULACIÓN DE AUTOMÓVILES, SE DENOMINA:", "ops": ["Autovía", "Carretera", "Autopista", "Carretera convencional"] },
+        { "q": "¿QUÉ COMPLEMENTO TIENE LA LUZ DE GÁLIBO EN DETERMINADOS VEHÍCULOS Y REMOLQUES?", "ops": ["Mejorar la visibilidad del conductor.", "Reflejar la luz trasera.", "Señalar su volumen.", "Indicar la dirección."] },
+        { "q": "EL PUNTO 5 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, LA PERSONA INSCRITA COMO RESPONSABLE DE UN VEHÍCULO EN EL REGISTRO MERCANTIL, SE DENOMINA:", "ops": ["Usuario del vehículo.", "Conductor habitual.", "Titular del vehículo.", "Todas son incorrectas."] },
+        { "q": "¿QUÉ LUZ SE UTILIZA PARA INDICAR LA PRESENCIA Y LA ANCHURA DEL VEHÍCULO VISTA DESDE ATRÁS?", "ops": ["Luz de freno.", "Luz de posición trasera.", "Luz de marcha atrás.", "Luces cortas."] },
+        { "q": "DE CONFORMIDAD CON EL PUNTO 77 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, LA VÍA CICLISTA SEÑALIZADA SOBRE LA ACERA SE DENOMINA...", "ops": ["Carril-bici protegido.", "Acera-bici.", "Pista-bici.", "Senda ciclable."] },
+        { "q": "SEGÚN EL PUNTO 15 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, EL VEHÍCULO DESTINADO AL TRANSPORTE DE HASTA OCHO PERSONAS SE DENOMINA:", "ops": ["Autobús.", "Turismo.", "Automóvil especial.", "Camión."] },
+        { "q": "EL CRUCE A LA MISMA ALTURA ENTRE UNA VÍA Y UNA LÍNEA DE FERROCARRIL SE DENOMINA:", "ops": ["Refugio.", "Paso a nivel.", "Intersección.", "Plataforma."] },
+        { "q": "SEGÚN EL PUNTO 11 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, LOS VEHÍCULOS CUYA TARA NO SUPERA 350 KG Y NO ALCANZAN MÁS DE 45 KM/H SE DENOMINAN:", "ops": ["Vehículos especiales.", "Vehículos de movilidad reducida.", "Ciclomotores.", "Remolques agrícolas."] },
+        { "q": "SEGÚN LA LEY DE SEGURIDAD VIAL ¿QUIÉN SE CONSIDERA \"CONDUCTOR\"?", "ops": ["Persona que va al mando de un vehículo.", "Persona que maneja el mecanismo de dirección de un vehículo.", "Persona que está a cargo de los mandos adicionales en vehículos que circulen en función de aprendizaje de la conducción.", "Todas las respuestas son correctas."] },
+        { "q": "SEGÚN EL PUNTO 26 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, EL VEHÍCULO ESPECIAL AUTOPROPULSADO CONCEBIDO PARA ARRASTRAR O EMPUJAR ÚTILES:", "ops": ["Tractor de servicios.", "Tractor de obras.", "Tractocamión.", "Vehículo especial."] },
+        { "q": "VÍA PÚBLICA PAVIMENTADA SITUADA FUERA DE POBLADO:", "ops": ["Autopista", "Travesía.", "Carretera.", "Zona rural."] }
+      ]
+    },
+    {
+      "id": 108,
+      "nombre": "Ley de Seguridad Vial: Conceptos básicos - Test n°4",
+      "preguntas": [
+        { "q": "SEGÚN EL PUNTO 9 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, LOS VEHÍCULOS DENOMINADOS \"CICLOMOTORES\" INCLUYEN:", "ops": ["Vehículo de dos ruedas.", "Vehículo de tres ruedas.", "Vehículo de cuatro ruedas", "Todas son correctas."] },
+        { "q": "SEGÚN LA LEY DE SEGURIDAD VIAL, VEHÍCULO DE MOTOR QUE SIRVE NORMALMENTE PARA EL TRANSPORTE DE PERSONAS O COSAS O AMBAS A LA VEZ:", "ops": ["Motocicleta.", "Autobús", "Automóvil.", "Vehículo especial."] },
+        { "q": "SEGÚN LA LEY DE SEGURIDAD VIAL, EL CONDUCTOR HABITUAL DE UN VEHÍCULO ES:", "ops": ["Persona inscrita en el Registro de Tráfico", "Persona inscrita en el Registro de Conductores e Infractores.", "Persona inscrita en el Registro de Sanciones.", "Todas son incorrectas."] },
+        { "q": "SEGÚN EL PUNTO 13 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, EL VEHÍCULO DESTINADO AL TRANSPORTE DE PERSONAS O COSAS SE DENOMINA:", "ops": ["Automóvil.", "Autobús.", "Turismo.", "Autocar."] },
+        { "q": "SEGÚN EL PUNTO 81 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, LA INMOVILIZACIÓN DE UN VEHÍCULO POR MENOS DE DOS MINUTOS SIN ABANDONARLO SE DENOMINA...", "ops": ["Detención.", "Estacionamiento.", "Parada.", "Inmovilización breve."] },
+        { "q": "SEGÚN EL PUNTO 16 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, EL VEHÍCULO DESTINADO AL TRANSPORTE DE MÁS DE NUEVE PERSONAS SE DENOMINA:", "ops": ["Autobús.", "Remolque.", "Turismo.", "Automóvil."] },
+        { "q": "SEGÚN EL PUNTO 20 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, UN VEHÍCULO NO AUTOPROPULSADO DISEÑADO PARA SER REMOLCADO SE DENOMINA:", "ops": ["Tractocamión.", "Remolque.", "Semirremolque.", "Vehículo mixto adaptable."] },
+        { "q": "¿QUÉ LUZ SE UTILIZA PARA ILUMINAR LA VÍA POR DETRÁS DEL VEHÍCULO Y ADVERTIR QUE ESTE VA A RETROCEDER?", "ops": ["Luz de frenado.", "Luz de marcha atrás.", "Luz antiniebla trasera.", "Luz de gálibo."] },
+        { "q": "DE CONFORMIDAD CON EL PUNTO 71 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, ¿QUÉ TIPO DE TRAMO DE CARRETERA DISCURRE FUERA DE UN POBLADO?", "ops": ["Travesía.", "Poblado.", "Vía urbana.", "Todas son incorrectas."] },
+        { "q": "¿CÓMO SE DENOMINA LA LUZ UTILIZADA PARA SEÑALIZAR UN VEHÍCULO ESTACIONADO EN ZONA EDIFICADA?", "ops": ["Luz antiniebla trasera.", "Luz de estacionamiento.", "Luz de gálibo.", "Luz de posición delantera."] },
+        { "q": "DE ACUERDO CON EL PUNTO 75 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, LA VÍA CICLISTA QUE DISCURRE ADOSADA A LA CALZADA, EN UNO O AMBOS SENTIDOS, ES...", "ops": ["Carril-bici protegido.", "Acera-bici.", "Carril-bici.", "Pista-bici."] },
+        { "q": "¿QUÉ TIPO DE NUDO VIARIO PERMITE QUE TODOS LOS CRUCES DE TRAYECTORIAS SE REALICEN A NIVEL?", "ops": ["Glorieta.", "Paso a nivel.", "Intersección.", "Refugio."] },
+        { "q": "LA LUZ UTILIZADA PARA MEJORAR LA VISIBILIDAD DEL VEHÍCULO EN CASO DE NIEBLA, NEVADA O POLVO SE LLAMA:", "ops": ["Luz antiniebla delantera.", "Luz antiniebla trasera.", "Luz de posición delantera.", "Luz de gálibo."] },
+        { "q": "¿CÓMO SE DENOMINA LA LUZ INSTALADA CERCA DEL BORDE SUPERIOR DEL VEHÍCULO PARA INDICAR SU ANCHURA TOTAL?", "ops": ["Luz de gálibo.", "Luz antiniebla trasera.", "Luz de cruce.", "Luz de posición trasera."] },
+        { "q": "SEGÚN LA LEY DE SEGURIDAD VIAL, EL AUTOMÓVIL CONSTITUIDO POR UN VEHÍCULO DE MOTOR ENGANCHADO A UN REMOLQUE SE DENOMINA:", "ops": ["Vehículo mixto adaptable.", "Tractocarro", "Tren de carretera.", "Vehículo especial."] }
+      ]
+    },
+    {
+      "id": 109,
+      "nombre": "Ley de Seguridad Vial: Conceptos básicos - Test n°5",
+      "preguntas": [
+        { "q": "SEGÚN EL PUNTO 76 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, EL CARRIL-BICI QUE INCLUYE ELEMENTOS LATERALES QUE LO SEPARAN FÍSICAMENTE DE LA CALZADA, ES...", "ops": ["Carril-bici.", "Acera-bici.", "Pista-bici.", "Carril-bici protegido."] },
+        { "q": "EL VEHÍCULO ESPECIAL QUE TRANSPORTA MÁQUINAS AGRÍCOLAS SE DENOMINA:", "ops": ["Tractor agrícola.", "Portador.", "Motocultor.", "Máquina agrícola remolcada."] },
+        { "q": "SEGÚN EL PUNTO 2 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, LA PERSONA QUE CONDUCE DE MANERA USUAL UN VEHÍCULO SE DENOMINA:", "ops": ["Conductor habitual.", "Conductor.", "Conductor profesional.", "Titular del vehículo."] },
+        { "q": "SEGÚN EL PUNTO 70 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, ¿QUÉ SE DEFINE COMO UN ESPACIO QUE INCLUYE EDIFICIOS Y SEÑALES DE ENTRADA Y SALIDA EN SUS VÍAS?", "ops": ["Travesía.", "Poblado.", "Vía urbana.", "Vía interurbana."] },
+        { "q": "¿QUÉ LUZ INDICA A LOS USUARIOS QUE EL CONDUCTOR ESTÁ ACCIONANDO EL FRENO DE SERVICIO?", "ops": ["Luz de frenado.", "Luz de antiniebla trasera.", "Luz de marcha atrás.", "Luz de cruce."] },
+        { "q": "SEGÚN EL PUNTO 29 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, EL VEHÍCULO ESPECIAL AUTOPROPULSADO DE UN EJE DIRIGIBLE POR MANCERAS SE DENOMINA:", "ops": ["Tractor agrícola.", "Tractocarro.", "Motocultor.", "Máquina agrícola automotriz."] },
+        { "q": "SEGÚN EL PUNTO 10 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, EL VEHÍCULO QUE MARCHA POR RAÍLES INSTALADOS EN LA VÍA SE DENOMINA:", "ops": ["Tren", "Trolebús", "Tranvía.", "Vehículo agrícola."] },
+        { "q": "EL ESPACIO LONGITUDINAL AFIRMADO CONTIGUO A LA CALZADA, DESTINADO AL USO EXCEPCIONAL DE VEHÍCULOS SE DENOMINA:", "ops": ["Refugio.", "Plataforma.", "Arcén.", "Carril."] },
+        { "q": "SEGÚN EL PUNTO 74 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, ¿CÓMO SE LLAMA LA VÍA DISEÑADA PARA EL TRÁFICO DE CICLOS, CON SEÑALIZACIÓN HORIZONTAL Y VERTICAL?", "ops": ["Carril-bici.", "Vía ciclista.", "Acera-bici.", "Senda ciclable."] },
+        { "q": "SEGÚN EL PUNTO 3 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, LA PERSONA QUE CONDUCE PROFESIONALMENTE VEHÍCULOS DESTINADOS AL TRANSPORTE DE MERCANCÍAS O PERSONAS SE DENOMINA:", "ops": ["Conductor habitual.", "Conductor profesional.", "Titular del vehículo.", "Conductor."] },
+        { "q": "¿QUÉ TÉRMINO SE UTILIZA PARA DEFINIR LA BANDA LONGITUDINAL QUE PERMITE LA CIRCULACIÓN DE UNA FILA DE VEHÍCULOS?", "ops": ["Plataforma.", "Calzada.", "Carril.", "Arcén."] },
+        { "q": "AUTOMÓVIL DISEÑADO PARA TRANSPORTAR MERCANCÍAS O PERSONAS CON UN MÁXIMO DE NUEVE PLAZAS:", "ops": ["Vehículo mixto adaptable.", "Autobús.", "Turismo.", "Tractocamión."] },
+        { "q": "DE CONFORMIDAD CON EL PUNTO 80 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, LA INMOVILIZACIÓN DE UN VEHÍCULO POR EMERGENCIA O PARA CUMPLIR UN PRECEPTO ES...", "ops": ["Parada.", "Estacionamiento.", "Detención.", "Detención en emergencia."] },
+        { "q": "DE ACUERDO A LA LEY DE SEGURIDAD VIAL, SE DEFINE BOGIE COMO:", "ops": ["Vehículo especial.", "Automóvil.", "Vagón.", "Grupo de ejes."] },
+        { "q": "SEGÚN EL PUNTO 28 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, EL VEHÍCULO ESPECIAL AUTOPROPULSADO CONCEBIDO PARA ACCIONAR APEROS:", "ops": ["Tractor agrícola.", "Tractor de servicios.", "Tractocarro.", "Máquina agrícola automotriz."] }
+      ]
+    },
+    {
+      "id": 110,
+      "nombre": "Ley de Seguridad Vial: Conceptos básicos - Test n°6",
+      "preguntas": [
+        { "q": "SEGÚN EL PUNTO 66 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, ¿QUÉ TIPO DE VÍA ESTÁ DISEÑADA PARA LA EXCLUSIVA CIRCULACIÓN DE AUTOMÓVILES Y TIENE ACCESO LIMITADO?", "ops": ["Autovía.", "Vía para automóviles.", "Carretera convencional.", "Autopista."] },
+        { "q": "¿CUÁNTAS PLAZAS TIENE UN TURISMO, SEGÚN EL PUNTO 15 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL?", "ops": ["Además del asiento del conductor, 9 plazas como máximo.", "Además del asiento del conductor, 9 plazas como mínimo.", "Además del asiento del conductor, 8 plazas como máximo.", "Además del asiento del conductor, 8 plazas como mínimo."] },
+        { "q": "¿CÓMO SE DENOMINA LA MASA EFECTIVA DEL VEHÍCULO Y DE SU CARGA, INCLUYENDO PASAJEROS?", "ops": ["Tara.", "M.M.A.", "Masa por eje.", "Masa en carga."] },
+        { "q": "¿CÓMO SE LLAMA EL VEHÍCULO AUTOPROPULSADO, DISEÑADO PARA EFECTUAR TRABAJOS AGRÍCOLAS?", "ops": ["Tractocarro.", "Tractor agrícola.", "Máquina agrícola automotriz.", "Motocultor."] },
+        { "q": "SEGÚN LA LEY DE SEGURIDAD VIAL, LA PERSONA QUE TRANSITA A PIE POR LAS VÍAS PÚBLICAS SE DENOMINA:", "ops": ["Usuario.", "Interesado.", "Peatón.", "Habitante."] },
+        { "q": "EL VEHÍCULO ESPECIAL AUTOPROPULSADO, DE DOS O MÁS EJES, DISEÑADO PARA EL TRANSPORTE EN CAMPO DE PRODUCTOS AGRÍCOLAS SE DENOMINA:", "ops": ["Tractor agrícola.", "Tractocarro.", "Motocultor.", "Máquina agrícola automotriz."] },
+        { "q": "SEGÚN EL PUNTO 8 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, EL CICLO DE DOS RUEDAS SE DENOMINA:", "ops": ["Bicicleta.", "Ciclo.", "Vehículo especial.", "Automóvil."] },
+        { "q": "EL DISPOSITIVO QUE REFLEJA LA LUZ PARA INDICAR LA PRESENCIA DEL VEHÍCULO SE LLAMA:", "ops": ["Cataóptico.", "Catadioptrico.", "Refractóptico", "Retrorreflector"] },
+        { "q": "SEGÚN EL PUNTO 79 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, LA VÍA PARA PEATONES Y CICLOS QUE DISCURRE POR PARQUES, JARDINES O BOSQUES SE LLAMA...", "ops": ["Senda ciclable.", "Pista-bici.", "Carril-bici.", "Vía para automóviles."] },
+        { "q": "SEGÚN EL PUNTO 25 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, EL VEHÍCULO AUTOPROPULSADO O REMOLCADO CONCEBIDO PARA REALIZAR OBRAS SE DENOMINA:", "ops": ["Vehículo especial.", "Tractor agrícola.", "Tractocarro.", "Vehículo mixto adaptable."] },
+        { "q": "EL AUTOMÓVIL DE DOS RUEDAS CON MOTOR DE CILINDRADA SUPERIOR A 50 CM³ Y VELOCIDAD MÁXIMA MAYOR DE 45 KM/H SE DENOMINA:", "ops": ["Bicicleta.", "Motocicleta.", "Ciclomotor.", "Turismo."] },
+        { "q": "¿CÓMO SE LLAMA LA PARTE DE LA CARRETERA DEDICADA A LA CIRCULACIÓN DE VEHÍCULOS?", "ops": ["Carril.", "Arcén.", "Calzada.", "Plataforma."] },
+        { "q": "DE CONFORMIDAD CON EL PUNTO 71 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, ¿QUÉ TIPO DE TRAMO DE CARRETERA DISCURRE DENTRO DE UN POBLADO?", "ops": ["Travesía.", "Poblado.", "Vía urbana.", "Vía interurbana."] },
+        { "q": "¿SEGÚN LA LEY DE SEGURIDAD VIAL QUÉ ELEMENTO SE CONSIDERA UN CATADIÓPTRICO?", "ops": ["Ninguna de las 3 es correcta.", "Señales retrorreflectantes del ADR.", "Las placas de matrícula retrorreflectantes.", "Las demás placas y señales retrorreflectantes que deban llevarse para cumplir la reglamentación vigente sobre la utilización de determinadas categorías de vehículos o de determinados modos de funcionamiento"] },
+        { "q": "¿QUÉ ZONA DE LA CARRETERA ESTÁ DEDICADA AL USO DE VEHÍCULOS, FORMANDO LA CALZADA Y LOS ARCENES?", "ops": ["Camino.", "Plataforma.", "Calzada.", "Carril."] }
+      ]
+    }
             { nombre: "29. Infracciones en la Ley de Seguridad Vial", tests: [] },
             { nombre: "30. Sanciones en la Ley de Seguridad Vial", tests: [] },
             { nombre: "31. Responsabilidad en la Ley de Seguridad Vial", tests: [] },
