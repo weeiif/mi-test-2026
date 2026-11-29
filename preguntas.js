@@ -2104,7 +2104,7 @@ const datosTemas = {
         { "q": "SEGÚN EL ÁMBITO DE APLICACIÓN DEL REGLAMENTO GENERAL DE CIRCULACIÓN, ¿CUÁLES DE ESTOS ESPACIOS ESTÁN EXCLUIDOS?", "ops": ["Travesías.", "Caminos dentro de fincas privadas destinados al uso exclusivo de sus propietarios.", "Zonas de servicio en autovías.", "Áreas de descanso de autopistas."] }
       ]
     }
-  ]
+  ] },
             { nombre: "28. Ley de Seguridad Vial: Conceptos básicos",
   tests: [
     {
