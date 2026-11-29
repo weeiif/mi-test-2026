@@ -2233,6 +2233,7 @@ const datosTemas = {
         { "q": "¿QUÉ ZONA DE LA CARRETERA ESTÁ DEDICADA AL USO DE VEHÍCULOS, FORMANDO LA CALZADA Y LOS ARCENES?", "ops": ["Camino.", "Plataforma.", "Calzada.", "Carril."] }
       ]
     }
+      ]},
             { nombre: "29. Infracciones en la Ley de Seguridad Vial", tests: [] },
             { nombre: "30. Sanciones en la Ley de Seguridad Vial", tests: [] },
             { nombre: "31. Responsabilidad en la Ley de Seguridad Vial", tests: [] },
