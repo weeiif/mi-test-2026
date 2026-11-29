@@ -2230,7 +2230,7 @@ const datosTemas = {
         { "q": "¿CÓMO SE LLAMA LA PARTE DE LA CARRETERA DEDICADA A LA CIRCULACIÓN DE VEHÍCULOS?", "ops": ["Carril.", "Arcén.", "Calzada.", "Plataforma."] },
         { "q": "DE CONFORMIDAD CON EL PUNTO 71 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, ¿QUÉ TIPO DE TRAMO DE CARRETERA DISCURRE DENTRO DE UN POBLADO?", "ops": ["Travesía.", "Poblado.", "Vía urbana.", "Vía interurbana."] },
         { "q": "¿SEGÚN LA LEY DE SEGURIDAD VIAL QUÉ ELEMENTO SE CONSIDERA UN CATADIÓPTRICO?", "ops": ["Ninguna de las 3 es correcta.", "Señales retrorreflectantes del ADR.", "Las placas de matrícula retrorreflectantes.", "Las demás placas y señales retrorreflectantes que deban llevarse para cumplir la reglamentación vigente sobre la utilización de determinadas categorías de vehículos o de determinados modos de funcionamiento"] },
-        { "q": "¿QUÉ ZONA DE LA CARRETERA ESTÁ DEDICADA AL USO DE VEHÍCULOS, FORMANDO LA CALZADA Y LOS ARCENES?", "ops": ["Camino.", "Plataforma.", "Calzada.", "Carril."] }
+        { "q": "¿QUÉ ZONA DE LA CARRETERA ESTÁ DEDICADA AL USO DE VEHÍCULOS, FORMANDO LA CALZADA Y LOS ARCENES?", "ops": ["Camino.", "Plataforma.", "Calzada.", "Carril."] },
       ]
     }
          ] },
