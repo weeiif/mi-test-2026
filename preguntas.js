@@ -2102,8 +2102,6 @@ const datosTemas = {
         { "q": "SEGÚN EL ÁMBITO DE APLICACIÓN DEL REGLAMENTO GENERAL DE CIRCULACIÓN, ¿QUIÉN PUEDE REGULAR LA CIRCULACIÓN EN VÍAS PRIVADAS NO ABIERTAS AL PÚBLICO?", "ops": ["Los usuarios.", "Los titulares de las vías o terrenos privados.", "Las autoridades locales.", "Los conductores de los vehículos."], "c": 1 },
         { "q": "¿QUÉ CONDICIÓN DEBE CUMPLIR LA REGULACIÓN EN VÍAS PRIVADAS SEGÚN EL REGLAMENTO GENERAL DE CIRCULACIÓN?", "ops": ["Que sea autorizada por las autoridades locales.", "Que consten con la licencia correspondiente.", "Que permitan circular a cualquier vehículo.", "Que lo hagan de manera que no desvirtúen las normas, ni induzcan a confusión con ellas."], "c": 3 },
         { "q": "SEGÚN EL ÁMBITO DE APLICACIÓN DEL REGLAMENTO GENERAL DE CIRCULACIÓN, ¿CUÁLES DE ESTOS ESPACIOS ESTÁN EXCLUIDOS?", "ops": ["Travesías.", "Caminos dentro de fincas privadas destinados al uso exclusivo de sus propietarios.", "Zonas de servicio en autovías.", "Áreas de descanso de autopistas."], "c": 1 }
-      ]
-    }
   ] },
             { nombre: "28. Ley de Seguridad Vial: Conceptos básicos",
   tests: [
@@ -2231,11 +2229,131 @@ const datosTemas = {
         { "q": "DE CONFORMIDAD CON EL PUNTO 71 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, ¿QUÉ TIPO DE TRAMO DE CARRETERA DISCURRE DENTRO DE UN POBLADO?", "ops": ["Travesía.", "Poblado.", "Vía urbana.", "Vía interurbana."], "c": 0 },
         { "q": "¿SEGÚN LA LEY DE SEGURIDAD VIAL QUÉ ELEMENTO SE CONSIDERA UN CATADIÓPTRICO?", "ops": ["Ninguna de las 3 es correcta.", "Señales retrorreflectantes del ADR.", "Las placas de matrícula retrorreflectantes.", "Las demás placas y señales retrorreflectantes que deban llevarse para cumplir la reglamentación vigente sobre la utilización de determinadas categorías de vehículos o de determinados modos de funcionamiento"], "c": 0 },
         { "q": "¿QUÉ ZONA DE LA CARRETERA ESTÁ DEDICADA AL USO DE VEHÍCULOS, FORMANDO LA CALZADA Y LOS ARCENES?", "ops": ["Camino.", "Plataforma.", "Calzada.", "Carril."], "c": 1 }
+         ] },
+            { nombre: "29. Infracciones en la Ley de Seguridad Vial",
+             tests: [
+    {
+      "id": 111,
+      "nombre": "Ley de Seguridad Vial: Infracciones. - Test n°1",
+      "preguntas": [
+        { "q": "¿CIRCULAR CON UN VEHÍCULO CUYA CARGA HA CAÍDO A LA VÍA CREANDO GRAVE [PELIGRO] ESTÁ CLASIFICADO COMO...?", "ops": ["Grave.", "Muy grave.", "No se considera infracción.", "Leve."], "c": 1 },
+        { "q": "INCUMPLIR LAS NORMAS SOBRE EL RÉGIMEN DE AUTORIZACIÓN Y FUNCIONAMIENTO DE CENTROS DE FORMACIÓN VIAL SE CONSIDERA...?", "ops": ["Leve.", "Muy grave.", "Grave.", "No se considera infracción."], "c": 2 },
+        { "q": "LAS ACCIONES Y MISIONES [OMISIONES] CONTRARIAS A LA LEY DE TRÁFICO:", "ops": ["No serán sancionadas si son leves.", "Tendrán carácter de infracciones administrativas.", "Serán siempre consideradas como delitos.", "Todas son incorrectas."], "c": 1 },
+        { "q": "SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL INCUMPLIR LAS DISPOSICIONES SOBRE PREFERENCIA DE PASO ESTÁ CLASIFICADO COMO:", "ops": ["Grave.", "Muy grave.", "No se considera infracción.", "Leve."], "c": 0 },
+        { "q": "¿CAUSAR DAÑOS A LA INFRAESTRUCTURA DE LA VÍA O ALTERACIONES A LA CIRCULACIÓN DEBIDOS A LA MASA O DIMENSIONES DEL VEHÍCULO SIN AUTORIZACIÓN SE CONSIDERA...?", "ops": ["Grave.", "Muy grave.", "No se considera infracción.", "Leve."], "c": 0 },
+        { "q": "¿CIRCULAR CON UN VEHÍCULO QUE INCUMPLA LAS CONDICIONES TÉCNICAS REGLAMENTARIAS ESTÁ CLASIFICADO COMO...?", "ops": ["Muy grave.", "Grave.", "No se considera infracción.", "Leve."], "c": 1 },
+        { "q": "¿NO FACILITAR LA IDENTIDAD AL AGENTE DE TRÁFICO EN UN ACCIDENTE DE CIRCULACIÓN ESTÁ CLASIFICADO COMO...?", "ops": ["Leve.", "Grave.", "Muy grave.", "No se considera infracción."], "c": 1 },
+        { "q": "¿SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL NO RESPETAR LA LUZ ROJA DE UN SEMÁFORO ESTÁ CLASIFICADO COMO...?", "ops": ["Muy grave.", "No se considera infracción.", "Grave.", "Leve."], "c": 2 },
+        { "q": "¿SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL CIRCULAR CON MENORES DE 12 AÑOS COMO PASAJEROS EN MOTOCICLETAS CUANDO NO ESTÉ PERMITIDO ES...?", "ops": ["Muy grave.", "Grave.", "No se considera infracción.", "Leve."], "c": 1 },
+        { "q": "NO INSTALAR LA SEÑALIZACIÓN DE OBRAS O HACERLO INCUMPLIENDO LA NORMATIVA PONIENDO EN GRAVE RIESGO LA SEGURIDAD VIAL ESTÁ CLASIFICADO COMO...?", "ops": ["Grave.", "Muy grave.", "No se considera infracción.", "Leve."], "c": 1 },
+        { "q": "SEGÚN EL ARTÍCULO 74 DE LA LEY DE TRÁFICO, LAS ACCIONES U OMISIONES CONTRARIAS A LA LEY TENDRÁN EL CARÁCTER DE...", "ops": ["Sólo serán sancionadas si son delitos penales.", "Infracciones administrativas.", "Serán siempre infracciones graves.", "Solo aplican a conductores de vehículos a motor."], "c": 1 },
+        { "q": "SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL, REALIZAR OBRAS EN LA VÍA SIN COMUNICARLAS PREVIAMENTE A LA AUTORIDAD COMPETENTE ES...", "ops": ["No se considera infracción.", "Leve.", "Grave.", "Muy grave."], "c": 1 },
+        { "q": "¿CÓMO SE SANCIONAN LAS INFRACCIONES RELACIONADAS CON EL INCUMPLIMIENTO DEL ASEGURAMIENTO OBLIGATORIO DE LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL?", "ops": ["Grave.", "Muy grave.", "Leve.", "Se sanciona según legislación específica."], "c": 3 },
+        { "q": "¿CONDUCIR UN VEHÍCULO CARECIENDO DEL PERMISO O LICENCIA DE CONDUCCIÓN CORRESPONDIENTE SE CONSIDERA...?", "ops": ["Muy grave.", "Grave.", "Leve.", "No se considera infracción."], "c": 0 }
+      ]
+    },
+    {
+      "id": 112,
+      "nombre": "Ley de Seguridad Vial: Infracciones. - Test n°2",
+      "preguntas": [
+        { "q": "¿CÓMO SE SANCIONAN LAS INFRACCIONES RELACIONADAS CON EL ARTÍCULO 52 DE LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL SOBRE PUBLICIDAD?", "ops": ["Grave.", "Según la legislación sobre defensa de consumidores y usuarios.", "Muy grave.", "No se sancionan."], "c": 1 },
+        { "q": "¿CONDUCIR UN VEHÍCULO TENIENDO EL PERMISO DE CONDUCCIÓN SUSPENDIDO COMO MEDIDA CAUTELAR SE CONSIDERA...?", "ops": ["Muy grave.", "Grave.", "Leve.", "No se considera infracción."], "c": 0 },
+        { "q": "INCUMPLIR LA OBLIGACIÓN DE IMPEDIR QUE UN VEHÍCULO SEA CONDUCIDO POR QUIEN NUNCA HAYA OBTENIDO EL PERMISO DE CONDUCCIÓN SE CONSIDERA...?", "ops": ["Grave.", "Muy grave.", "No se considera infracción.", "Leve."], "c": 1 },
+        { "q": "LLEVAR UN MECANISMO DE DETECCIÓN DE RADARES EN EL VEHÍCULO ES...?", "ops": ["Muy grave.", "Grave.", "No se considera infracción.", "Leve."], "c": 1 },
+        { "q": "¿SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL CONDUCIR UN VEHÍCULO CON UNA AUTORIZACIÓN QUE CARECE DE VALIDEZ SE CONSIDERA...?", "ops": ["Muy grave.", "No se considera infracción.", "Grave.", "Leve."], "c": 2 },
+        { "q": "¿LA OCUPACIÓN EXCESIVA DEL VEHÍCULO QUE SUPONGA AUMENTAR EN UN 50% EL NÚMERO DE PLAZAS AUTORIZADAS ESTÁ CLASIFICADA COMO...?", "ops": ["Muy grave.", "Grave.", "Leve.", "No se considera infracción."], "c": 0 },
+        { "q": "CRUZAR UN PASEO PEATONAL MIRANDO EL MÓVIL ES INFRACCIÓN:", "ops": ["Grave.", "Muy grave.", "No se considera infracción.", "Leve."], "c": 3 },
+        { "q": "CONDUCIR CON PRESENCIA DE DROGAS EN EL ORGANISMO SE CONSIDERA...", "ops": ["No se considera infracción.", "Grave.", "Muy grave.", "Leve."], "c": 2 },
+        { "q": "INCUMPLIR LA NORMATIVA SOBRE LOS CURSOS DE CONDUCCIÓN SEGURA Y EFICIENTE ESTÁ CLASIFICADO COMO...?", "ops": ["No se considera infracción.", "Muy grave.", "Leve.", "Grave."], "c": 3 },
+        { "q": "¿SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL CONDUCIR UTILIZANDO MANUALMENTE UN DISPOSITIVO DE TELEFONÍA MÓVIL ESTÁ CLASIFICADO COMO...?", "ops": ["Grave.", "Muy grave.", "Leve.", "No se considera infracción."], "c": 0 },
+        { "q": "¿CONDUCIR UN VEHÍCULO CON LA CARGA MAL ACONDICIONADA O CON PELIGRO DE CAÍDA ESTÁ CLASIFICADO COMO...?", "ops": ["Muy grave.", "Leve.", "Grave.", "No se considera infracción."], "c": 2 },
+        { "q": "INCUMPLIR LAS NORMAS DE ACTUACIÓN POR OPERADORES VINCULADOS A LA JEFATURA CENTRAL DE TRÁFICO SE CONSIDERA...?", "ops": ["Grave.", "Muy grave.", "Leve.", "No se considera infracción."], "c": 0 },
+        { "q": "¿RESPETAR LA SEÑAL DE STOP ESTÁ CONSIDERADO COMO...?", "ops": ["Muy grave.", "Grave.", "Leve.", "No se considera infracción."], "c": 3 },
+        { "q": "INCUMPLIR LAS NORMAS DE ACTUACIÓN POR OPERADORES VINCULADOS A LA JEFATURA CENTRAL DE TRÁFICO QUE IMPIDAN LAS LABORES DE CONTROL O INSPECCIÓN SE CLASIFICA COMO...?", "ops": ["No se considera infracción.", "Muy grave.", "Grave.", "Leve."], "c": 1 }
+      ]
+    },
+    {
+      "id": 113,
+      "nombre": "Ley de Seguridad Vial: Infracciones. - Test n°3",
+      "preguntas": [
+        { "q": "¿NEGARSE A SOMETERSE A LAS PRUEBAS PARA DETECCIÓN DE ALCOHOL O DROGAS SE CLASIFICA COMO...?", "ops": ["Muy grave.", "Grave.", "Leve.", "No se considera infracción."], "c": 0 },
+        { "q": "¿QUÉ CONDUCTA ESTÁ TIPIFICADA COMO INFRACCIÓN LEVE SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL?", "ops": ["El impago de peaje cuando no es exigible.", "El impago de peaje, tasa o precio público cuando sean exigibles.", "Circular sin alumbrado en patín eléctrico.", "Usar una vía pública sin autorización."], "c": 1 },
+        { "q": "SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL, INCUMPLIR LA OBLIGACIÓN DE ESTAR EN TODO MOMENTO EN CONDICIONES DE CONTROLAR EL VEHÍCULO...", "ops": ["Constituye una infracción leve.", "Constituye una infracción grave.", "No constituye infracción alguna.", "Constituye una infracción muy grave."], "c": 1 },
+        { "q": "¿CIRCULAR EN POSICIÓN PARALELA CON VEHÍCULOS QUE TIENEN PROHIBIDO HACERLO SE CONSIDERA...?", "ops": ["Leve.", "Muy grave.", "Grave.", "No se considera infracción."], "c": 2 },
+        { "q": "¿NO RESPETAR LAS SEÑALES DE UN AGENTE DE TRÁFICO SE CLASIFICA COMO...?", "ops": ["Muy grave.", "Grave.", "Leve.", "Todas son incorrectas."], "c": 1 },
+        { "q": "PARAR O ESTACIONAR EN ZONAS DE USO EXCLUSIVO PARA PERSONAS CON DISCAPACIDAD:", "ops": ["Leve.", "Grave.", "Muy grave.", "Todas son incorrectas."], "c": 1 },
+        { "q": "INCUMPLIR LAS NORMAS DE FUNCIONAMIENTO DE CENTROS DE ENSEÑANZA Y FORMACIÓN VIAL QUE INCIDAN DIRECTAMENTE EN LA SEGURIDAD VIAL ESTÁ CLASIFICADO COMO...?", "ops": ["Muy grave.", "Grave.", "Leve.", "No se considera infracción."], "c": 0 },
+        { "q": "¿CIRCULAR CON UN VEHÍCULO QUE INCUMPLA LAS CONDICIONES TÉCNICAS QUE AFECTEN GRAVEMENTE A LA SEGURIDAD VIAL ESTÁ CLASIFICADO COMO...?", "ops": ["Grave.", "Muy grave.", "No se considera infracción.", "Leve."], "c": 1 },
+        { "q": "NO HACER USO DEL ALUMBRADO REGLAMENTARIO AL CIRCULAR POR UNA VÍA ESTÁ CLASIFICADO COMO...", "ops": ["No se considera infracción.", "Muy grave.", "Leve.", "Grave."], "c": 3 },
+        { "q": "¿PARAR EN CURVAS O CAMBIOS DE RASANTE ESTÁ CONSIDERADO...?", "ops": ["Muy grave.", "Grave.", "Leve.", "No se considera infracción."], "c": 1 },
+        { "q": "¿ARROJAR OBJETOS A LA VÍA QUE PUEDAN OBSTACULIZAR LA CIRCULACIÓN ESTÁ CLASIFICADO COMO...?", "ops": ["Muy grave.", "Grave.", "Leve.", "No se considera infracción."], "c": 1 },
+        { "q": "¿CIRCULAR EN UNA BICICLETA SIN HACER USO DEL ALUMBRADO REGLAMENTARIO ES...", "ops": ["Es una infracción grave.", "Es una infracción leve.", "No es una infracción según la ley.", "Es una infracción muy grave."], "c": 1 },
+        { "q": "INCUMPLIR LAS NORMAS QUE REGULAN ACTIVIDADES INDUSTRIALES QUE AFECTAN DIRECTAMENTE A LA SEGURIDAD VIAL SE CONSIDERA...", "ops": ["Leve.", "Grave.", "No se considera infracción.", "Muy grave."], "c": 3 },
+        { "q": "INSTALAR INHIBIDORES DE RADARES O CINEMÓMETROS EN UN VEHÍCULO SE CLASIFICA COMO...", "ops": ["No se considera infracción.", "Grave.", "Muy grave.", "Leve."], "c": 2 }
+             ] },
+                 {
+      "id": 114,
+      "nombre": "Ley de Seguridad Vial: Infracciones. - Test n°4",
+      "preguntas": [
+        { "q": "¿LA OCUPACIÓN EXCESIVA DEL VEHÍCULO QUE SUPONGA AUMENTAR EN UN 50% EL NÚMERO DE PLAZAS, INCLUIDA EL CONDUCTOR...?", "ops": ["Muy grave.", "Grave.", "Leve.", "Todas son incorrectas."], "c": 0 },
+        { "q": "¿USAR UN DISPOSITIVO MÓVIL MANTENIÉNDOLO AJUSTADO ENTRE EL CASCO Y LA CABEZA ES...?", "ops": ["Leve.", "Muy grave.", "Grave.", "No se considera infracción."], "c": 2 },
+        { "q": "¿PARTICIPAR EN COMPETICIONES O CARRERAS NO AUTORIZADAS ESTÁ CLASIFICADO COMO...?", "ops": ["Grave.", "Muy grave.", "No se considera infracción.", "Leve."], "c": 1 },
+        { "q": "¿PARTICIPAR EN LA ALTERACIÓN DEL FUNCIONAMIENTO DEL TACÓGRAFO O LIMITADOR DE VELOCIDAD SE CONSIDERA...?", "ops": ["Leve.", "Grave.", "Muy grave.", "No se considera infracción."], "c": 2 },
+        { "q": "SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL, CONDUCIR UTILIZANDO CASCOS DE AUDIO O AURICULARES ES CONSIDERADO...", "ops": ["Grave.", "Muy grave.", "Leve.", "No se considera infracción."], "c": 0 },
+        { "q": "PARAR O ESTACIONAR EN UN CARRIL BUS ES UNA INFRACCIÓN:", "ops": ["Leve.", "Grave.", "Muy grave.", "Todas son incorrectas."], "c": 1 },
+        { "q": "¿CUÁL DE ESTAS CONDUCTAS SE CONSIDERA INFRACCIÓN LEVE SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL?", "ops": ["No usar reflectantes mientras se realiza ejercicio por la noche.", "Circular en bicicleta sin prendas reflectantes.", "Circular en bicicleta sin prendas antirreflectantes.", "Circular en bicicleta sin timbre."], "c": 3 },
+        { "q": "¿NO IDENTIFICAR VERAZMENTE AL CONDUCTOR RESPONSABLE DE UNA INFRACCIÓN CUANDO ES REQUERIDO SE CONSIDERA...?", "ops": ["Muy grave.", "Leve.", "Grave.", "No se considera infracción."], "c": 0 },
+        { "q": "CIRCULAR EN SENTIDO CONTRARIO AL ESTABLECIDO SE CONSIDERA...?", "ops": ["Muy grave.", "No se considera infracción.", "Grave.", "Leve."], "c": 0 },
+        { "q": "¿CONDUCIR UN VEHÍCULO TENIENDO PROHIBIDO SU USO..?", "ops": ["Muy grave.", "Grave.", "Leve.", "No se considera infracción."], "c": 0 },
+        { "q": "CIRCULAR CON MENORES DE 14 AÑOS COMO PASAJEROS EN MOTOCICLETAS CUANDO NO ESTÉ PERMITIDO ES...?", "ops": ["Muy grave.", "Grave.", "No se considera infracción.", "Leve."], "c": 1 },
+        { "q": "INSTALAR LOS DISPOSITIVOS DE ALERTA AL CONDUCTOR EN LOS GARAJES O APARCAMIENTOS EN LOS TÉRMINOS LEGALES ESTÁ CLASIFICADO COMO...?", "ops": ["Muy grave.", "Grave.", "No se considera infracción.", "Leve."], "c": 2 },
+        { "q": "INCUMPLIR LAS NORMAS EN MATERIA DE AUXILIO EN VÍAS PÚBLICAS SE CLASIFICA COMO...?", "ops": ["Muy grave.", "Leve.", "No se considera infracción.", "Grave."], "c": 3 },
+        { "q": "¿QUÉ INFRACCIÓN ES CONDUCIR CON LA CARGA MAL ACONDICIONADA O CON RIESGO DE CAÍDA SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL?", "ops": ["Muy grave.", "Grave.", "Leve.", "No se considera infracción."], "c": 1 }
+      ]
+    },
+    {
+      "id": 115,
+      "nombre": "Ley de Seguridad Vial: Infracciones. - Test n°5",
+      "preguntas": [
+        { "q": "¿UTILIZAR DISPOSITIVOS DE INTERCOMUNICACIÓN NO AUTORIZADOS EN PRUEBAS DE OBTENCIÓN DE PERMISOS O LICENCIAS SE CLASIFICA COMO...?", "ops": ["Grave.", "Muy grave.", "Leve.", "No se considera infracción."], "c": 1 },
+        { "q": "¿CONDUCIR DE MANERA NEGLIGENTE ESTÁ CLASIFICADO COMO...?", "ops": ["Leve.", "No se considera infracción.", "Grave.", "Muy grave."], "c": 2 },
+        { "q": "INCUMPLIR LAS NORMAS SOBRE LOS CURSOS DE CONDUCCIÓN SEGURA Y EFICIENTE QUE AFECTEN ELEMENTOS ESENCIALES RELACIONADOS CON LA SEGURIDAD VIAL SE CLASIFICA COMO...?", "ops": ["Muy grave.", "No se considera infracción.", "Grave.", "Leve."], "c": 2 },
+        { "q": "¿NO VERIFICAR QUE LAS PLACAS DE MATRÍCULA NO PRESENTAN OBSTÁCULOS PARA SU LECTURA SE CONSIDERA...?", "ops": ["Leve.", "Muy grave.", "Grave.", "No se considera infracción."], "c": 2 },
+        { "q": "¿QUÉ CONDUCTA ES CONSIDERADA UNA INFRACCIÓN LEVE SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL?", "ops": ["Circular en bicicleta sin hacer uso del alumbrado reglamentario.", "Exceder los límites de velocidad en bicicleta.", "No usar casco en bicicleta.", "No señalizar un giro en bicicleta."], "c": 3 },
+        { "q": "SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL, EL IMPAGO DE PEAJE, TASA O PRECIO PÚBLICO CUANDO SEA EXIGIBLE ES...", "ops": ["No es una infracción según la ley.", "Es considerada una infracción grave.", "Es considerada una infracción leve.", "Solo es infracción si se repite tres veces."], "c": 2 },
+        { "q": "¿CONDUCIR UN VEHÍCULO QUE TENGA INSTALADOS INHIBIDORES DE RADARES O CINEMÓMETROS SE CLASIFICA COMO...?", "ops": ["Muy grave.", "Leve.", "Grave.", "No se considera infracción."], "c": 0 },
+        { "q": "¿SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL NO HACER USO DEL CINTURÓN DE SEGURIDAD ESTÁ CLASIFICADO COMO...?", "ops": ["Muy grave.", "Grave.", "Leve.", "No se considera infracción."], "c": 1 },
+        { "q": "¿LA CONDUCCIÓN TEMERARIA ESTÁ CLASIFICADA COMO...?", "ops": ["Leve.", "Grave.", "No se considera infracción.", "Muy grave."], "c": 3 },
+        { "q": "¿SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL NO UTILIZAR CORRECTAMENTE LOS SISTEMAS DE RETENCIÓN INFANTIL SE CONSIDERA...?", "ops": ["Grave.", "Muy grave.", "Leve.", "No se considera infracción."], "c": 0 },
+        { "q": "¿SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL ARROJAR OBJETOS A LA VÍA O SUS INMEDIACIONES QUE PUEDAN PRODUCIR INCENDIOS O ACCIDENTES ESTÁ CLASIFICADO COMO...?", "ops": ["Muy grave.", "No se considera infracción.", "Grave.", "Leve."], "c": 2 },
+        { "q": "DE CONFORMIDAD CON LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL, ¿UTILIZAR MANUALMENTE UN NAVEGADOR MIENTRAS SE CONDUCE ESTÁ CLASIFICADO COMO...?", "ops": ["Muy grave.", "No se considera infracción.", "Leve.", "Grave."], "c": 3 },
+        { "q": "SEGÚN EL ARTÍCULO 74, ¿CÓMO SE CLASIFICAN LAS INFRACCIONES EN ESTA LEY DE TRÁFICO?", "ops": ["Leve, menos grave, grave", "Leves, graves y muy graves.", "Menos leves, graves y muy graves.", "Todas son incorrectas."], "c": 1 },
+        { "q": "CIRCULAR CON UN VEHÍCULO QUE CAREZCA DE AUTORIZACIÓN ADMINISTRATIVA O INCUMPLA LAS CONDICIONES DE ESTA SE CLASIFICA COMO...?", "ops": ["No se considera infracción.", "Muy grave.", "Grave.", "Leve."], "c": 2 }
+      ]
+    },
+    {
+      "id": 116,
+      "nombre": "Ley de Seguridad Vial: Infracciones. - Test n°6",
+      "preguntas": [
+        { "q": "SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL, NO HACER USO DE ELEMENTOS O PRENDAS REFLECTANTES EN BICICLETA ES...?", "ops": ["Una infracción grave.", "Una infracción leve.", "Una infracción administrativa sin clasificación.", "Permitido en zonas rurales."], "c": 0 },
+        { "q": "¿CIRCULAR POR AUTOPISTAS O AUTOVÍAS CON VEHÍCULOS QUE TIENEN PROHIBIDO HACERLO ESTÁ CLASIFICADO COMO...?", "ops": ["Grave.", "Muy grave.", "No se considera infracción.", "Leve."], "c": 0 },
+        { "q": "¿SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL PARAR O ESTACIONAR EN UN TÚNEL ES...?", "ops": ["Leve.", "Grave.", "Muy grave.", "No se considera infracción."], "c": 1 },
+        { "q": "¿NO MANTENER LA DISTANCIA DE SEGURIDAD CON EL VEHÍCULO PRECEDENTE ESTÁ CLASIFICADO COMO...?", "ops": ["Grave.", "Leve.", "Muy grave.", "No se considera infracción."], "c": 0 },
+        { "q": "NO RESPETAR LAS RESTRICCIONES DERIVADAS DE PROTOCOLOS POR CONTAMINACIÓN:", "ops": ["Grave.", "Leve.", "Muy grave.", "No se considera infracción."], "c": 0 },
+        { "q": "PARAR O ESTACIONAR EN UN CARRIL BUS ES UNA INFRACCIÓN:", "ops": ["Leve.", "Grave.", "Muy grave.", "Todas son incorrectas."], "c": 1 },
+        { "q": "INCUMPLIR LAS NORMAS SOBRE EL USO DE ALCOHOLÍMETROS ANTIARRANQUE SE CLASIFICA COMO...?", "ops": ["Leve.", "Grave.", "No se considera infracción.", "Muy grave."], "c": 3 },
+        { "q": "¿SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL NO RESPETAR LA SEÑAL DE CEDA EL PASO ESTÁ CLASIFICADO COMO...?", "ops": ["Muy grave.", "No se considera infracción.", "Grave.", "Leve."], "c": 2 },
+        { "q": "SEGÚN LA LEY SOBRE TRÁFICO, CIRCULACIÓN DE VEHÍCULOS A MOTOR Y SEGURIDAD VIAL INCUMPLIR LAS DISPOSICIONES SOBRE ADELANTAMIENTOS ES UNA INFRACCIÓN:", "ops": ["Grave.", "Muy grave.", "No se considera infracción.", "Leve."], "c": 0 },
+        { "q": "AUMENTAR EN MÁS DEL 50% LOS TIEMPOS DE CONDUCCIÓN O MINORAR EN MÁS DEL 50% LOS TIEMPOS DE DESCANSO REGLAMENTARIOS ESTÁ CLASIFICADO COMO...?", "ops": ["Grave.", "No se considera infracción.", "Leve.", "Muy grave."], "c": 3 },
+        { "q": "CIRCULAR CON UN VEHÍCULO CUYO PERMISO DE CIRCULACIÓN ESTÁ SUSPENDIDO SE CLASIFICA COMO...?", "ops": ["Grave.", "Muy grave.", "No se considera infracción.", "Leve."], "c": 1 },
+        { "q": "NO RESPETAR LAS RESTRICCIONES DE CIRCULACIÓN POR EPISODIOS DE CONTAMINACIÓN O ZONAS DE BAJAS EMISIONES ESTÁ CLASIFICADO COMO...?", "ops": ["Leve.", "Grave.", "Muy grave.", "No se considera infracción."], "c": 1 },
+        { "q": "REALIZAR OBRAS EN LA VÍA SIN LA AUTORIZACIÓN CORRESPONDIENTE SE CLASIFICA COMO...?", "ops": ["Muy grave.", "Leve.", "Grave.", "No se considera infracción."], "c": 2 }
       ]
     }
-         ] },
-            { nombre: "29. Infracciones en la Ley de Seguridad Vial", tests: [] },
-            { nombre: "30. Sanciones en la Ley de Seguridad Vial", tests: [] },
+            { nombre: "30. Sanciones en la Ley de Seguridad Vial",
+             tests: [
+                 
+             ] },
             { nombre: "31. Responsabilidad en la Ley de Seguridad Vial", tests: [] },
             { nombre: "32. Procedimiento Sancionador en la Ley de Seguridad Vial", tests: [] },
             { nombre: "33. Normas de comportamiento en la circulación", tests: [] },
