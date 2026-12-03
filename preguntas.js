@@ -2349,7 +2349,7 @@ const datosTemas = {
         { "q": "NO RESPETAR LAS RESTRICCIONES DE CIRCULACIÓN POR EPISODIOS DE CONTAMINACIÓN O ZONAS DE BAJAS EMISIONES ESTÁ CLASIFICADO COMO...?", "ops": ["Leve.", "Grave.", "Muy grave.", "No se considera infracción."], "c": 1 },
         { "q": "REALIZAR OBRAS EN LA VÍA SIN LA AUTORIZACIÓN CORRESPONDIENTE SE CLASIFICA COMO...?", "ops": ["Muy grave.", "Leve.", "Grave.", "No se considera infracción."], "c": 2 }
       ]
-    }
+    },
             { nombre: "30. Sanciones en la Ley de Seguridad Vial",
              tests: [
                  
