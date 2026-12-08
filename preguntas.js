@@ -2352,42 +2352,7 @@ const datosTemas = {
     },
             { nombre: "30. Sanciones en la Ley de Seguridad Vial",
              tests: [
-                 {
-      "id": 117,
-      "nombre": "Ley de Seguridad Vial: Sanciones. - Test n°1",
-      "preguntas": [
-        { "q": "SEGÚN EL ARTÍCULO 77.Ñ) DE LA LEY SOBRE TRÁFICO, NO INSTALAR O HACERLO INCUMPLIENDO LA NORMATIVA DE SEÑALIZACIÓN DE OBRAS SE SANCIONARÁ (ART. 80.2) CON:", "ops": ["Multa de 500 euros.", "Multa de 3.000 a 20.000 euros.", "Multa de 1.000 euros.", "Multa de 2.000 euros."], "c": 1 },
-        { "q": "SEGÚN EL ARTÍCULO 77.T) DE LA LEY SOBRE TRÁFICO, INCUMPLIR NORMAS DE ACTUACIÓN DE OPERADORES DE LA JEFATURA CENTRAL DE TRÁFICO SE SANCIONARÁ (ART. 80.2) CON:", "ops": ["Multa de 1.000 euros.", "Multa de 2.000 euros.", "Multa de 500 euros.", "Multa de 3.000 a 20.000 euros."], "c": 3 },
-        { "q": "SEGÚN EL ARTÍCULO 77.N) DE LA LEY SOBRE TRÁFICO, REALIZAR EN LA VÍA OBRAS SIN AUTORIZACIÓN O ALTERAR SEÑALIZACIÓN SE SANCIONARÁ (ART. 80.2) CON:", "ops": ["Multa de 1.000 euros.", "Multa de 6.000 euros.", "Multa de 3.000 a 20.000 euros.", "Multa de 500 euros."], "c": 2 },
-        { "q": "SEGÚN EL ARTÍCULO 77.H) DE LA LEY SOBRE TRÁFICO, INSTALAR INHIBIDORES DE RADARES O CINEMÓMETROS EN VEHÍCULOS SE SANCIONARÁ (ART.80.2) CON:", "ops": ["Multa de 3.000 euros.", "Multa de 2.000 euros.", "Multa de 6.000 euros.", "Multa de 1.000 euros."], "c": 2 },
-        { "q": "SEGÚN EL ARTÍCULO 81 DE LA LEY SOBRE TRÁFICO, ¿EN CUÁNTO PUEDE INCREMENTARSE LA CUANTÍA DE LAS MULTAS ESTABLECIDAS EN EL ARTÍCULO 80.1 Y EN EL ANEXO IV?", "ops": ["En un 20%.", "En un 10%.", "En un 30%.", "En un 50%."], "c": 2 },
-        { "q": "SEGÚN EL ARTÍCULO 77.S) DE LA LEY SOBRE TRÁFICO, INCUMPLIR NORMAS SOBRE CURSOS DE CONDUCCIÓN SEGURA Y EFICIENTE SE SANCIONARÁ (ART. 80.2) CON:", "ops": ["Multa de 1.000 euros.", "Multa de 500 euros.", "Multa de 2.000 euros.", "Multa de 3.000 a 20.000 euros."], "c": 3 },
-        { "q": "EL ARTÍCULO 80.1 DE LA LEY SOBRE TRÁFICO, INDICA QUE LAS INFRACCIONES LEVES SERÁN SANCIONADAS CON:", "ops": ["Multa de hasta 200 euros.", "Multa de hasta 100 euros.", "Multa de hasta 500 euros.", "Según el anexo IV."], "c": 1 },
-        { "q": "EL ARTÍCULO 80.1 DE LA LEY SOBRE TRÁFICO, ESTABLECE QUE LAS INFRACCIONES MUY GRAVES SE PENALIZAN CON:", "ops": ["Multa de 100 euros.", "Multa de 200 euros.", "Multa de 500 euros.", "Según lo previsto en el anexo IV."], "c": 3 },
-        { "q": "SEGÚN EL ARTÍCULO 77.0) DE LA LEY SOBRE TRÁFICO, INCUMPLIR NORMAS INDUSTRIALES QUE AFECTEN LA SEGURIDAD VIAL SERÁ SANCIONADO (ART. 80.2) CON:", "ops": ["Multa de 6.000 euros.", "Multa de 1.000 euros.", "Multa de 500 euros.", "Multa de 3.000 a 20.000 euros."], "c": 3 },
-        { "q": "SEGÚN EL ARTÍCULO 77.R) DE LA LEY SOBRE TRÁFICO, CAUSAR DAÑOS A LA INFRAESTRUCTURA DE LA VÍA SIN AUTORIZACIÓN SERÁ SANCIONADO (ART. 80.2) CON:", "ops": ["Multa de 500 euros.", "Multa de 2.000 euros.", "Multa de 1.000 euros.", "Multa de 3.000 a 20.000 euros."], "c": 3 },
-        { "q": "SEGÚN EL ARTÍCULO 77.Q) DE LA LEY SOBRE TRÁFICO, INCUMPLIR NORMAS EN CENTROS DE FORMACIÓN VIAL QUE AFECTEN LA SEGURIDAD VIAL SE SANCIONARÁ (ART. 80.2) CON:", "ops": ["Multa de 1.000 euros.", "Multa de 3.000 a 20.000 euros.", "Multa de 500 euros.", "Multa de 2.000 euros."], "c": 1 },
-        { "q": "EL ART. 80.4 DE LA LEY SOBRE TRÁFICO ESTABLECE QUE EN EL SUPUESTO DE LA INFRACCIÓN PREVISTA EN EL ART. 77.U), EL ASPIRANTE NO PODRÁ PRESENTARSE A LAS PRUEBAS PARA LA OBTENCIÓN O RECUPERACIÓN DEL PERMISO O LICENCIA DURANTE:", "ops": ["Tres meses.", "Un año.", "Nueve meses.", "Seis meses."], "c": 3 }
-      ]
-    },
-    {
-      "id": 118,
-      "nombre": "Ley de Seguridad Vial: Sanciones. - Test n°2",
-      "preguntas": [
-        { "q": "EL ARTÍCULO 81 DE LA LEY SOBRE TRÁFICO INDICA QUE LAS MULTAS PUEDEN INCREMENTARSE EN FUNCIÓN DE:", "ops": ["Los antecedentes del infractor y el tipo de vehículo.", "El tiempo transcurrido desde la última sanción.", "La gravedad del hecho y el lugar de la infracción.", "La gravedad del hecho y el criterio de proporcionalidad."], "c": 3 },
-        { "q": "EL ARTÍCULO 80.1 DE LA LEY SOBRE TRÁFICO, INDICA QUE LAS INFRACCIONES GRAVES SERÁN SANCIONADAS CON:", "ops": ["Multa de 200 euros.", "Multa 100 euros.", "Multa de 500 euros.", "Según el anexo IV."], "c": 0 },
-        { "q": "SEGÚN EL ARTÍCULO 77.P) DE LA LEY SOBRE TRÁFICO, INSTALAR INHIBIDORES DE RADARES EN VEHÍCULOS SERÁ SANCIONADO (ART. 80.2) CON:", "ops": ["Multa de 3.000 a 20.000 euros.", "Multa de 1.000 euros.", "Multa de 500 euros.", "Multa de 2.000 euros."], "c": 0 },
-        { "q": "EN EL SUPUESTO DE CONDUCCIÓN CON TASAS DE ALCOHOL SUPERIORES A LAS REGLAMENTARIAMENTE ESTABLECIDAS, SEGÚN EL ART. 80.2, ESTA SANCIÓN SE IMPONDRÁ...", "ops": ["A cualquier conductor que exceda el límite permitido.", "Únicamente al conductor que exceda la tasa permitida en un 50 %.", "Únicamente al conductor que ya haya sido sancionado el año anterior o supere el doble de la tasa permitida.", "A todos los conductores sin distinción."], "c": 2 },
-        { "q": "SEGÚN EL ARTÍCULO 80.3 DE LA LEY SOBRE TRÁFICO, ¿QUÉ SANCIÓN SE IMPONE SI SE REALIZAN ACTIVIDADES DURANTE LA SUSPENSIÓN DE LA AUTORIZACIÓN Y ES EL PRIMER QUEBRANTAMIENTO?", "ops": ["Suspensión adicional de tres meses.", "Suspensión adicional de seis meses.", "Suspensión adicional de un año.", "Suspensión adicional de dos años."], "c": 1 },
-        { "q": "SEGÚN EL ARTÍCULO 77.C) DE LA LEY SOBRE TRÁFICO, CONDUCIR CON PRESENCIA DE DROGAS EN EL ORGANISMO, SE SANCIONARÁ (ART.80.2) CON:", "ops": ["Multa de 500 euros.", "Multa de 1.000 euros.", "Multa de 2.000 euros.", "Multa de 6.000 euros."], "c": 1 },
-        { "q": "SEGÚN EL ARTÍCULO 80.3 DE LA LEY SOBRE TRÁFICO, QUE INDICA \"INCUMPLIR LAS NORMAS SOBRE EL RÉGIMEN DE AUTORIZACIÓN Y FUNCIONAMIENTO DE CENTROS\", ¿CUÁL PUEDE SER LA SANCIÓN IMPUESTA?", "ops": ["Multa de 6.000 euros.", "Suspensión de la autorizaci[ón] por hasta un año.", "Multa de 1.000 euros.", "Suspensión de autorización por dos años."], "c": 1 },
-        { "q": "SEGÚN EL ART.80.2, INCUMPLIR EL TITULAR O EL ARRENDATARIO DEL VEHÍCULO CON EL QUE SE HAYA COMETIDO LA INFRACCIÓN LA OBLIGACIÓN DE IDENTIFICAR VERAZMENTE AL CONDUCTOR RESPONSABLE DE DICHA INFRACCIÓN, CUANDO SEAN DEBIDAMENTE REQUERIDOS, SERÁ SANCIONADO...", "ops": ["Con el doble de la prevista para la resolución que la motivó, si es leve, y el doble, si es grave o muy leve.", "Con el doble de la prevista para la infracción originaria que la motivó, si es grave, y el triple, si es leve o menos grave.", "Con el doble de la prevista para la infracción originaria que la motivó, si es leve, y el triple, si es grave o muy grave.", "Todas son incorrectas."], "c": 2 },
-        { "q": "SEGÚN EL ARTÍCULO 80.3 DE LA LEY SOBRE TRÁFICO, ¿QUÉ SANCIÓN SE IMPONE SI SE REALIZAN ACTIVIDADES DURANTE LA SUSPENSIÓN Y ES EL SEGUNDO O POSTERIOR QUEBRANTAMIENTO?", "ops": ["Suspensión adicional de tres meses.", "Suspensión adicional de seis meses.", "Suspensión adicional de un año.", "Suspensión adicional de dos años."], "c": 2 },
-        { "q": "SEGÚN EL ARTÍCULO 77.D) DE LA LEY SOBRE TRÁFICO, INCUMPLIR LA OBLIGACIÓN DE SOMETERSE A PRUEBAS DE ALCOHOL O DROGAS, SERÁ SANCIONADO (ART.80.2) CON:", "ops": ["Multa de 3.000 euros.", "Multa de 500 euros.", "Multa de 1.000 euros.", "Multa de 6.000 euros."], "c": 2 }
-            ]
-         }
-     ]
-    }
+      
              ] },
             { nombre: "31. Responsabilidad en la Ley de Seguridad Vial", tests: [] },
             { nombre: "32. Procedimiento Sancionador en la Ley de Seguridad Vial", tests: [] },
