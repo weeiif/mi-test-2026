@@ -2384,6 +2384,10 @@ const datosTemas = {
         { "q": "SEGÚN EL ART.80.2, INCUMPLIR EL TITULAR O EL ARRENDATARIO DEL VEHÍCULO CON EL QUE SE HAYA COMETIDO LA INFRACCIÓN LA OBLIGACIÓN DE IDENTIFICAR VERAZMENTE AL CONDUCTOR RESPONSABLE DE DICHA INFRACCIÓN, CUANDO SEAN DEBIDAMENTE REQUERIDOS, SERÁ SANCIONADO...", "ops": ["Con el doble de la prevista para la resolución que la motivó, si es leve, y el doble, si es grave o muy leve.", "Con el doble de la prevista para la infracción originaria que la motivó, si es grave, y el triple, si es leve o menos grave.", "Con el doble de la prevista para la infracción originaria que la motivó, si es leve, y el triple, si es grave o muy grave.", "Todas son incorrectas."], "c": 2 },
         { "q": "SEGÚN EL ARTÍCULO 80.3 DE LA LEY SOBRE TRÁFICO, ¿QUÉ SANCIÓN SE IMPONE SI SE REALIZAN ACTIVIDADES DURANTE LA SUSPENSIÓN Y ES EL SEGUNDO O POSTERIOR QUEBRANTAMIENTO?", "ops": ["Suspensión adicional de tres meses.", "Suspensión adicional de seis meses.", "Suspensión adicional de un año.", "Suspensión adicional de dos años."], "c": 2 },
         { "q": "SEGÚN EL ARTÍCULO 77.D) DE LA LEY SOBRE TRÁFICO, INCUMPLIR LA OBLIGACIÓN DE SOMETERSE A PRUEBAS DE ALCOHOL O DROGAS, SERÁ SANCIONADO (ART.80.2) CON:", "ops": ["Multa de 3.000 euros.", "Multa de 500 euros.", "Multa de 1.000 euros.", "Multa de 6.000 euros."], "c": 2 }
+            ]
+         }
+     ]
+    }
              ] },
             { nombre: "31. Responsabilidad en la Ley de Seguridad Vial", tests: [] },
             { nombre: "32. Procedimiento Sancionador en la Ley de Seguridad Vial", tests: [] },
