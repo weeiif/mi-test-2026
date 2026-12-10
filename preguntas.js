@@ -2102,7 +2102,9 @@ const datosTemas = {
         { "q": "SEGÚN EL ÁMBITO DE APLICACIÓN DEL REGLAMENTO GENERAL DE CIRCULACIÓN, ¿QUIÉN PUEDE REGULAR LA CIRCULACIÓN EN VÍAS PRIVADAS NO ABIERTAS AL PÚBLICO?", "ops": ["Los usuarios.", "Los titulares de las vías o terrenos privados.", "Las autoridades locales.", "Los conductores de los vehículos."], "c": 1 },
         { "q": "¿QUÉ CONDICIÓN DEBE CUMPLIR LA REGULACIÓN EN VÍAS PRIVADAS SEGÚN EL REGLAMENTO GENERAL DE CIRCULACIÓN?", "ops": ["Que sea autorizada por las autoridades locales.", "Que consten con la licencia correspondiente.", "Que permitan circular a cualquier vehículo.", "Que lo hagan de manera que no desvirtúen las normas, ni induzcan a confusión con ellas."], "c": 3 },
         { "q": "SEGÚN EL ÁMBITO DE APLICACIÓN DEL REGLAMENTO GENERAL DE CIRCULACIÓN, ¿CUÁLES DE ESTOS ESPACIOS ESTÁN EXCLUIDOS?", "ops": ["Travesías.", "Caminos dentro de fincas privadas destinados al uso exclusivo de sus propietarios.", "Zonas de servicio en autovías.", "Áreas de descanso de autopistas."], "c": 1 }
-  ] },
+        ]
+    }
+      ] },
             { nombre: "28. Ley de Seguridad Vial: Conceptos básicos",
   tests: [
     {
@@ -2229,7 +2231,9 @@ const datosTemas = {
         { "q": "DE CONFORMIDAD CON EL PUNTO 71 DEL ANEXO I DE LA LEY DE SEGURIDAD VIAL, ¿QUÉ TIPO DE TRAMO DE CARRETERA DISCURRE DENTRO DE UN POBLADO?", "ops": ["Travesía.", "Poblado.", "Vía urbana.", "Vía interurbana."], "c": 0 },
         { "q": "¿SEGÚN LA LEY DE SEGURIDAD VIAL QUÉ ELEMENTO SE CONSIDERA UN CATADIÓPTRICO?", "ops": ["Ninguna de las 3 es correcta.", "Señales retrorreflectantes del ADR.", "Las placas de matrícula retrorreflectantes.", "Las demás placas y señales retrorreflectantes que deban llevarse para cumplir la reglamentación vigente sobre la utilización de determinadas categorías de vehículos o de determinados modos de funcionamiento"], "c": 0 },
         { "q": "¿QUÉ ZONA DE LA CARRETERA ESTÁ DEDICADA AL USO DE VEHÍCULOS, FORMANDO LA CALZADA Y LOS ARCENES?", "ops": ["Camino.", "Plataforma.", "Calzada.", "Carril."], "c": 1 }
-         ] },
+          ]
+        }    
+      ] },
             { nombre: "29. Infracciones en la Ley de Seguridad Vial",
              tests: [
     {
@@ -2291,7 +2295,7 @@ const datosTemas = {
         { "q": "INCUMPLIR LAS NORMAS QUE REGULAN ACTIVIDADES INDUSTRIALES QUE AFECTAN DIRECTAMENTE A LA SEGURIDAD VIAL SE CONSIDERA...", "ops": ["Leve.", "Grave.", "No se considera infracción.", "Muy grave."], "c": 3 },
         { "q": "INSTALAR INHIBIDORES DE RADARES O CINEMÓMETROS EN UN VEHÍCULO SE CLASIFICA COMO...", "ops": ["No se considera infracción.", "Grave.", "Muy grave.", "Leve."], "c": 2 }
              ] },
-                 {
+                {
       "id": 114,
       "nombre": "Ley de Seguridad Vial: Infracciones. - Test n°4",
       "preguntas": [
@@ -2349,7 +2353,8 @@ const datosTemas = {
         { "q": "NO RESPETAR LAS RESTRICCIONES DE CIRCULACIÓN POR EPISODIOS DE CONTAMINACIÓN O ZONAS DE BAJAS EMISIONES ESTÁ CLASIFICADO COMO...?", "ops": ["Leve.", "Grave.", "Muy grave.", "No se considera infracción."], "c": 1 },
         { "q": "REALIZAR OBRAS EN LA VÍA SIN LA AUTORIZACIÓN CORRESPONDIENTE SE CLASIFICA COMO...?", "ops": ["Muy grave.", "Leve.", "Grave.", "No se considera infracción."], "c": 2 }
       ]
-    },
+    }
+   ]},
             { nombre: "30. Sanciones en la Ley de Seguridad Vial",
              tests: [
       
